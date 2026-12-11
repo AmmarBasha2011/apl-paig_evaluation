@@ -1,0 +1,20 @@
+{
+  "name": "paig_evaluation",
+  "package": "paig-evaluation",
+  "version": "1.0.0",
+  "title": "مكتبة paig_evaluation للغة APL",
+  "description": "مكتبة paig_evaluation للغة APL. كلمات عربية للغة APL تلف حزمة paig_evaluation.",
+  "entry": "paig_evaluation_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "paig-evaluation"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "paig_evaluation"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-paig_evaluation"
+}
